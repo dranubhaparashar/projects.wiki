@@ -10,8 +10,10 @@ base: "/projects",
 
 
 2. To check which github account
- git remote -v  
-
+ 
+```
+git remote -v  
+```
 
 
 3. To comit changes
